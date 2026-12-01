@@ -16,6 +16,8 @@ Self-enroll for one of the sites, using the following instructions.
 
     [:octicons-arrow-right-24: Self-Enrollment - 2026-27 Site](https://ucdenver.instructure.com/enroll/RXKW4J){target="_blank"}
 
+    :octicons-arrow-right-24: Self-Enrollment - 2027-28 Site (Coming soon...)
+
     <!-- [:octicons-arrow-right-24: 2025-26 Standard Timeline Site](https://ucdenver.instructure.com/enroll/RXKW4J) -->
 
 -   :fontawesome-solid-timeline: **Alternate Track Canvas Site:**
